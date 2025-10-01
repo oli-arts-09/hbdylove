@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>🎂 Birthday Card — Green Leaves</title>
+  <link href="https://fonts.googleapis.com/css2?family=Amsterdam+Three&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Amsterdam Three', cursive;
+      background: url('https://images.rawpixel.com/image_social_landscape/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvcGQxOS1taW50eS0wMi1sZWFmXzEuanBn.jpg') no-repeat center center fixed;
+      background-size: cover;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      height: 100vh;
+      margin: 0;
+      overflow: hidden;
+      text-align: center;
+      color: #ff002bd3; /* wine red */
+      transform: translateY(-20px);
+    }
+
+    h1 {
+      font-size: 3rem;
+      text-shadow: 0 0 7px #ffd700, 0 0 16px #ffec8b; /* light golden glow on letters */
+      margin-bottom: 25px;
+    }
+
+    p {
+      font-size: 1.3rem;
+      text-shadow: 0 0 5px #ffd700, 0 0 10px #ffec8b;
+      margin-bottom: 35px;
+    }
+
+    button {
+      background: #ffd700;
+      color: #000000;
+      border: none;
+      padding: 14px 29px;
+      font-size: 1.1rem;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: bold;
+      transition: transform 0.3s ease;
+    }
+
+    button:hover {
+      transform: scale(1.1);
+      box-shadow: 0 0 15px #ffd700, 0 0 30px #ffec8b;
+    }
+
+    /* Modal */
+    .modal {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.85);
+      justify-content: center;
+      align-items: center;
+      z-index: 10;
+      flex-direction: column;
+    }
+
+    .modal-content {
+      background: linear-gradient(to bottom right, #ffffff, #dff0d8, #a3c47a);
+      border-radius: 20px;
+      padding: 20px;
+      text-align: center;
+      box-shadow: 0 0 29px rgba(163, 196, 122, 0.7);
+      color: #3a5f0b;
+      background-image: url('https://images.pond5.com/green-watercolor-background-leaves-animation-footage-237412971_iconl.jpeg');
+      background-size: cover;
+      background-position: center;
+    }
+
+    .modal img {
+      max-width: 180px;
+      margin-top: 40px; 
+      margin-bottom: 10px;
+      opacity: 0;
+      transform: scale(0.5);
+      animation: fadePop 1s ease forwards;
+    }
+
+    @keyframes fadePop {
+      0% { opacity: 0; transform: scale(0.5); }
+      60% { opacity: 1; transform: scale(1.1); }
+      100% { opacity: 1; transform: scale(1); }
+    }
+
+    .modal h2, .modal p, .close-btn {
+      position: relative;
+      z-index: 1;
+    }
+
+    .modal h2 {
+      opacity: 0;
+      animation: fadeIn 1s ease forwards;
+      animation-delay: 1s;
+    }
+
+    .modal p {
+      opacity: 0;
+      animation: fadeIn 1s ease forwards;
+      animation-delay: 2s;
+    }
+
+    .close-btn {
+      background: #ffd700;
+      color: #800000;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 8px;
+      cursor: pointer;
+      margin-top: 18px;
+      font-weight: bold;
+      opacity: 0;
+      animation: fadeIn 1s ease forwards;
+      animation-delay: 3s;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <h1> ૮ ․ ․ ྀིა My Love 🎉</h1>
+  <p>There's something special waiting for you ✨ જ⁀➴</p>
+  <button onclick="openModal()">Open Your Surprise! >ᴗ< </button>
+
+  <!-- Modal -->
+  <div class="modal" id="birthdayModal">
+    <div class="modal-content">
+      <img src="https://cdn.discordapp.com/attachments/1368100587761303715/1422899065590648882/Untitled124_20251001162224.png?ex=68de5985&is=68dd0805&hm=c940b3ee26de8b1ed44594218086ce048189e941e9ba2bb5d42827aeada76d87" alt="Birthday Cake">
+      <h2>🎂  Happiest Birthday Meri Jaan 🎉</h2>
+      <p><br>𐔌՞. .՞𐦯 ♡ On this special day, I want you to know that you are the light to my darkness, my sun in human form, my love, my darling, my baby, my peace, I'm really lucky and blessed to have you in my life who always lights me up and never fails to make me smile or laugh. You taught me many great things, you accepted and comforted me at my lowest moment, and was happy at my peak, and I promise you the same and more. You are everything to me hun, and I wish you a lifelong happiness life led with immense happiness and success, I want you to be mine for forever and beyond forever if god allows it,  I lovee youuu endlessly my home  ♡۶ৎ Meri Jaan, aj sath nhi h ham, pr ekdin firse honge ik, I'll wait for you, forever if required, please just don't give up on us, sab thik ho jayega. I love you </p>
+      <button class="close-btn" onclick="closeModal()">Close</button>
+    </div>
+  </div>
+
+  <script>
+    function openModal() {
+      document.getElementById('birthdayModal').style.display = 'flex';
+    }
+    function closeModal() {
+      document.getElementById('birthdayModal').style.display = 'none';
+    }
+  </script>
+</body>
+</html>
